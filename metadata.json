@@ -1,0 +1,5 @@
+{
+  "name": "CareerMatch AI",
+  "description": "Find the top 10 actively hiring job matches based on your resume using real-time Google Search grounding.",
+  "requestFramePermissions": []
+}
